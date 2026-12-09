@@ -1,33 +1,29 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Spot352 - Main Website</title>
-        <link rel="stylesheet" href="styles.css">
-        <link
-            href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
-            rel="stylesheet">
-    </head>
-    <body>
-        <header class="header-section">
-            <h1 class="main-title">Welcome to Spot's Main Website!</h1>
-            <h4 class="subtitle">This is the main website for Spot, where you
-                can
-                find all the latest updates and information about our
-                projects.</h4>
-        </header>
-
-        <main class="content-section">
-            Want to know more about our history and projects? Explore our history page to see how we started and what we've accomplished so far.
-            <a href="history.html" class="history-link">To track our History,
-                Click Here</a>
-            <br><br>
-            <a href="recordings.html" class="history-link">📼 View Recordings</a>
-        </main>
-
-        <footer class="footer-section">
-            <p>&copy; 2026 Spot. All rights reserved.</p>
-        </footer>
-    </body>
-</html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spot352 — Games &amp; tools</title>
+<meta name="description" content="Play MineC in your browser or download New, a free Windows and Mac toolbar for drawing over slides and apps.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101116;color:#f7f7fc;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main,header,footer{width:min(1120px,90%);margin:auto}header,nav,.logo,footer,.action,.meta{display:flex;align-items:center}header,footer{justify-content:space-between;border-bottom:1px solid #303038;height:88px}nav{gap:32px}a{color:inherit;text-decoration:none}nav a,footer{color:#bfc0cf;font-size:.94rem}nav a:hover,footer a:hover,summary:hover{color:#b8fb79}.logo{font-size:1.4rem;letter-spacing:-1px;font-weight:800;gap:11px}.logo svg{width:36px;fill:#b8fb79}h1,h2,p{margin:0}h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.05;letter-spacing:-.065em;margin:clamp(40px,6vw,76px) 0 36px}h1 span{color:#b8fb79}.projects{display:grid;grid-template-columns:1fr 1fr;gap:26px}article{min-width:0;background:#1b1c23;border:1px solid #34353f;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}.art{width:100%;aspect-ratio:2/1;display:block;overflow:hidden}canvas{image-rendering:pixelated}.body{padding:28px 30px 30px;flex:1;display:flex;flex-direction:column;align-items:flex-start}.meta{font:600 .8rem ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em;color:#c7b5ff;gap:9px}.meta:before{content:"";width:8px;height:8px;background:currentColor}article+article .meta{color:#99ccff}h2{font-size:2.4rem;letter-spacing:-.05em;margin:5px 0 2px}p{color:#c2c3d0;font-size:1.08rem;max-width:42ch;margin-bottom:24px}.action{background:#b8fb79;color:#11151b;font-weight:700;border-radius:11px;min-height:48px;padding:12px 21px;gap:11px;margin-top:auto}.action:hover{background-color:#c6ff95}.action svg{width:19px;height:19px}.download{background:#f3f4ff}.info{font-size:.9rem;color:#acafbf;margin-top:16px}summary{cursor:pointer}details p{font-size:.95rem;margin:12px 0 0}footer{margin-top:60px;border:0;border-top:1px solid #303038}article{position:relative}article .action:after{content:"";position:absolute;inset:0}article:has(.action:hover){border-color:#a2afc5}a:focus-visible,summary:focus-visible{outline:3px solid #73caff;outline-offset:4px}
+@media(max-width:740px){.projects{grid-template-columns:minmax(0,1fr)}header{height:72px}nav{gap:16px}nav a{font-size:.87rem}.logo{font-size:1.12rem;gap:6px}.logo svg{width:27px}.body{padding:22px}h1{margin:38px 0 26px}footer{margin-top:38px}}
+</style></head><body>
+<header><a class="logo" href="./"><svg viewBox="0 0 36 32" aria-hidden="true"><path fill-rule="evenodd" d="M8 0h4v4H8zm16 0h4v4h-4zM12 4h12v4h8v4h4v12h-4v-4h-4v8h-4v-4H12v4H8v-8H4v4H0V12h4V8h8zm-2 8v6h4v-6zm12 0v6h4v-6zM4 28h4v4H4zm24 0h4v4h-4z"/></svg>Spot352</a><nav><a href="https://spot352.github.io/history.html">History</a><a href="https://spot352.github.io/recordings.html">Recordings</a></nav></header>
+<main><h1>Games <span>&amp;</span> tools</h1>
+<div class="projects">
+<article><canvas class="art" id="land" width="320" height="160" role="img" aria-label="Voxel landscape with cubic trees and a waterfall"></canvas>
+<div class="body"><div class="meta">Browser game</div><h2>MineC</h2><p>Explore a block world, gather resources and build a shelter to survive the night.</p>
+<a class="action" href="https://spot352.github.io/minec/"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2L18 10 4 18Z"/></svg>Play online</a><span class="info">Runs in your browser · No installation</span></div></article>
+<article>
+<svg class="art" viewBox="0 0 540 270" role="img" aria-label="New’s floating toolbar with pen and eraser over a blue grid">
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 30V0H30" fill="none" stroke="#ffffff" stroke-opacity=".21"/></pattern><linearGradient id="blue" x2=".9" y2="1"><stop stop-color="#2449be"/><stop offset="1" stop-color="#6998ff"/></linearGradient><filter id="shadow" x="-40%" y="-50%" width="180%" height="230%"><feDropShadow dx="0" dy="13" stdDeviation="12" flood-opacity=".32"/></filter></defs>
+<path fill="url(#blue)" d="M0 0h540v270H0z"/><path fill="url(#grid)" d="M0 0h540v270H0z"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 205Q116 106 92 170T167 186Q232 150 214 203T361 200" stroke="#ff93ce" stroke-width="8"/><path d="M365 80Q393 36 447 45M431 28l21 16-21 20M68 59l17 12m-30 9 20 4m18-46 5 20" stroke="#ffea80" stroke-width="5"/>
+<g transform="translate(110 82)" filter="url(#shadow)"><rect width="320" height="106" rx="17" fill="#23232d" stroke="#535465"/><path stroke="#434451" d="M12 54H308"/><rect x="128" y="7" width="42" height="41" rx="10" fill="#2184ff"/><path fill="#383844" d="M12 62h144v35H12zM164 62h144v35H164z"/>
+<text x="17" y="35" fill="white" font-family="system-ui" font-weight="600" font-size="21">New</text>
+<g stroke="white" stroke-width="2.6"><path d="M94 16l8 22 4-8 9-4z" fill="white"/><path d="M139 37l2-7 14-14 5 5-14 14zM152 19l5 5M186 31l13-14 10 10-12 12h-4zM192 25l10 9M197 39h12M236 19l-7 7 7 7M229 26h12q10 0 9 11M285 19l7 7-7 7M292 26h-12q-10 0-9 11M95 80H73l7-7m-7 7 7 7M225 80h22l-7-7m7 7-7 7"/></g></g>
+<path stroke="#fff" stroke-width="4" d="M490 144q-4 23-21 26 19 2 21 24 4-22 20-24-17-4-20-26Z"/></g></svg>
+<div class="body"><div class="meta">Desktop app</div><h2>New</h2><p>Draw over any app, highlight a point and move between slides with a floating toolbar.</p>
+<a class="action download" href="new/index.html"><svg viewBox="0 0 20 20" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Get New</a>
+<span class="info">Free · Windows and macOS</span></div></article>
+</div></main><footer>© 2026 Spot352<a href="https://github.com/spot352">GitHub</a></footer>
+<script src="landscape.js"></script></body></html>
